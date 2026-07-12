@@ -1,0 +1,12 @@
+services:
+  redis:
+    image: redis:latest
+    container_name: i2i-redis
+    ports:
+      - "6379:6379"
+
+  redisinsight:
+    image: redis/redisinsight:latest
+    container_name: i2i-redisinsight
+    ports:
+      - "5540:5540"
